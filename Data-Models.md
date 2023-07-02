@@ -58,7 +58,7 @@ example:
 
 ```
 {
-    question: string,
+    content: string,
     time: time,
 }
 ```
@@ -67,7 +67,7 @@ example:
 
 ```
 {
-    question: "how are you?",
+    content: "how are you?",
     time: "2023-06-29",
 }
 ```
