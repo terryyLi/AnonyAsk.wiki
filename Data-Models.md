@@ -1,11 +1,11 @@
 # User:
 
-'''
+```
 {
     username: string,
     posts: Post[]
 }
-'''
+```
 
 example:
 
